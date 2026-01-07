@@ -5,7 +5,7 @@ A high-fidelity 3D visualization and control interface for a mobile dual-arm hum
 ## Features
 
 - **Interactive 3D Viewport**: Real-time rendering of the robot using React Three Fiber.
-- **29 DOF Control**: Precise manipulation of every joint including torso, head, dual 7-DOF arms, and 6-DOF hands.
+- **29 DOF Control**: Precise manipulation of every joint including torso, head, dual 7-DOF arms, and 4-DOF hands.
 - **JSON-Driven Kinematics**: Robot structure and limits are defined declaratively for easy configuration.
 - **Responsive Control Panel**: Grouped joint controls with real-time feedback.
 
