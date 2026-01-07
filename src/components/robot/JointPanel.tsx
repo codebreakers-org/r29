@@ -23,20 +23,20 @@ export function JointPanel({
     torso: robotSpec.joints.filter((j) => j.name.startsWith("torso")),
     head: robotSpec.joints.filter((j) => j.name.startsWith("head")),
     leftArm: robotSpec.joints.filter(
-      (j) => j.name.startsWith("left_shoulder") || 
-             j.name.startsWith("left_elbow") || 
-             j.name.startsWith("left_wrist")
+      (j) => j.name.startsWith("left_shoulder") ||
+        j.name.startsWith("left_elbow") ||
+        j.name.startsWith("left_wrist")
     ),
     leftHand: robotSpec.joints.filter(
-      (j) => (j.name.startsWith("left_thumb") && !j.name.includes("opposition")) || j.name.startsWith("left_fingers")
+      (j) => j.name.startsWith("left_thumb") || j.name.startsWith("left_fingers")
     ),
     rightArm: robotSpec.joints.filter(
-      (j) => j.name.startsWith("right_shoulder") || 
-             j.name.startsWith("right_elbow") || 
-             j.name.startsWith("right_wrist")
+      (j) => j.name.startsWith("right_shoulder") ||
+        j.name.startsWith("right_elbow") ||
+        j.name.startsWith("right_wrist")
     ),
     rightHand: robotSpec.joints.filter(
-      (j) => (j.name.startsWith("right_thumb") && !j.name.includes("opposition")) || j.name.startsWith("right_fingers")
+      (j) => j.name.startsWith("right_thumb") || j.name.startsWith("right_fingers")
     ),
   };
 

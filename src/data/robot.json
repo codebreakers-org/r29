@@ -135,14 +135,6 @@
       "limit": { "min": 0, "max": 90 }
     },
     {
-      "name": "left_thumb_opposition",
-      "parent": "left_thumb_flex",
-      "child": "left_thumb_tip",
-      "type": "revolute",
-      "axis": "Z",
-      "limit": { "min": 0, "max": 60 }
-    },
-    {
       "name": "left_fingers_pip",
       "parent": "left_hand",
       "child": "left_fingers_pip",
@@ -231,14 +223,6 @@
       "type": "revolute",
       "axis": "X",
       "limit": { "min": 0, "max": 90 }
-    },
-    {
-      "name": "right_thumb_opposition",
-      "parent": "right_thumb_flex",
-      "child": "right_thumb_tip",
-      "type": "revolute",
-      "axis": "Z",
-      "limit": { "min": 0, "max": 60 }
     },
     {
       "name": "right_fingers_pip",

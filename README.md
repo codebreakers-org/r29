@@ -15,15 +15,15 @@ The project follows a consistent naming convention for joints to simplify contro
 
 - **Torso**: `torso_yaw`, `torso_pitch`
 - **Head**: `head_yaw`, `head_pitch`, `head_roll`
-- **Arms**: 
+- **Arms**:
   - `side_shoulder_pitch`, `side_shoulder_yaw`
   - `side_elbow_roll_upper`, `side_elbow_flex`, `side_elbow_roll_lower`
   - `side_wrist_pitch`, `side_wrist_yaw`
 - **Hands**:
-  - `side_thumb_abduction`, `side_thumb_flexion`, `side_thumb_opposition`
+  - `side_thumb_abduction`, `side_thumb_flexion`
   - `side_fingers_pip`, `side_fingers_dip`
 
-*(where `side` is either `left` or `right`)*
+_(where `side` is either `left` or `right`)_
 
 ## Degrees of Freedom Breakdown
 
@@ -31,7 +31,7 @@ The project follows a consistent naming convention for joints to simplify contro
 - **Torso**: 2 (Yaw, Pitch)
 - **Head**: 3 (Yaw, Pitch, Roll)
 - **Arms**: 14 (7 per arm: Shoulder Pitch/Yaw, Elbow Roll Upper/Flex/Roll Lower, Wrist Pitch/Yaw)
-- **Hands**: 8 (4 per hand: Thumb Abduction/Flexion/Opposition, Fingers Pip/Dip)
+- **Hands**: 8 (4 per hand: Thumb Abduction/Flexion, Fingers Pip/Dip)
 - **Total**: 29 DOF
 
 ## Tech Stack
